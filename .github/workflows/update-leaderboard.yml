@@ -1,0 +1,41 @@
+name: Validate & Update DPR-100 Leaderboard
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scorecards/**'
+      - 'build_leaderboard.py'
+  pull_request:
+    paths:
+      - 'scorecards/**'
+      - 'build_leaderboard.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install scipy for exact Welch t-test p-values
+        run: pip install --no-cache-dir scipy
+      - name: Validate all scorecards and rebuild leaderboard.json
+        run: python build_leaderboard.py
+      - name: Commit updated leaderboard on main
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "dpr100-bot"
+          git config user.email "dpr100-bot@voxavocals.com"
+          git add leaderboard.json v23_multigenre_stats.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(leaderboard): auto-update DPR-100 aggregate stats from scorecards"
+            git push
+          else
+            echo "Leaderboard already up to date."
+          fi
