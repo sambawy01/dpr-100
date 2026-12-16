@@ -1,0 +1,7 @@
+# Beta 3 development protocol
+
+Freeze Beta 2. Rerun all 201 full files with two additional algorithms. Reuse locked Beat This! timelines. Select the highest one-to-one beat F1 pair within 55 ms, keeping original tempo and phase including octave disagreements. Average matched timestamps, taking a three-way median when the remaining engine agrees. Assess time coverage and onset contrast before applying the unchanged adaptive timing equation. No selection by grade. Use at least 24 consensus beats, minimum pair F1 0.70, qualifying coverage 0.70, onset lift 1.21. High support additionally requires 0.90 pair F1, 0.90 coverage, 1.27 lift and 70% third votes. These are heuristics, not probabilities.
+
+Primary evidence is the timing score and coverage on accepted tracks. Retain the original Beta 2 timing unchanged for abstentions only in a separately identified provisional full-panel leaderboard. Do not infer missing readiness from the other pillars. Show common brief/take slots and uncertainty due to abstentions. Recompute both catalog percentiles under identical rules. Keep six other pillar measurements and controls fixed. Report 10,000 paired bootstrap draws as in Beta 2. Inspect reference catalogs separately.
+
+Evaluate against known beats on all previous renderings and new tempo, phase, meter, and timbre conditions. Report event F1, abstentions, errors and whether the drift intervention lowers timing. Preserve failed cases. This remains a development panel with no new producer evidence.
