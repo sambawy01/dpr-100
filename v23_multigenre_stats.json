@@ -21,7 +21,7 @@
       "rel_key_hits": 9,
       "bpm_hits": 15,
       "clip_hits": 0,
-      "mean_allan": 1.23,
+      "mean_allan": 1.24,
       "mean_pq": 8.38,
       "genre_cond": {
         "g1_deep_house": 65.87,
@@ -121,6 +121,46 @@
       }
     },
     {
+      "model_id": "suno_61",
+      "model": "Suno 6.1",
+      "n": 18,
+      "cond_mean": 54.36,
+      "cond_sd": 8.23,
+      "cond_ci95": 4.09,
+      "cond_best": 70.84,
+      "kagn_mean": 53.18,
+      "kagn_sd": 8.05,
+      "kagn_ci95": 4.0,
+      "kagn_best": 70.84,
+      "p1": 8.48,
+      "p2": 16.58,
+      "p3": 13.59,
+      "p4": 0.5,
+      "p5": 15.2,
+      "exact_key_hits": 11,
+      "rel_key_hits": 13,
+      "bpm_hits": 9,
+      "clip_hits": 0,
+      "mean_allan": 4.25,
+      "mean_pq": 8.32,
+      "genre_cond": {
+        "g1_deep_house": 65.65,
+        "g2_hiphop_rnb": 47.95,
+        "g3_afro_arabic": 61.45,
+        "g4_acoustic_pop": 48.46,
+        "g5_indie_rock": 56.76,
+        "g6_funk_neosoul": 45.85
+      },
+      "genre_kagn": {
+        "g1_deep_house": 66.48,
+        "g2_hiphop_rnb": 46.36,
+        "g3_afro_arabic": 56.5,
+        "g4_acoustic_pop": 43.88,
+        "g5_indie_rock": 53.89,
+        "g6_funk_neosoul": 51.98
+      }
+    },
+    {
       "model_id": "yue2_3b",
       "model": "YuE2-3B (Symbolic ABC)",
       "n": 18,
@@ -182,7 +222,7 @@
       "bpm_hits": 4,
       "clip_hits": 18,
       "mean_allan": 6.2,
-      "mean_pq": 8.18,
+      "mean_pq": 8.19,
       "genre_cond": {
         "g1_deep_house": 58.19,
         "g2_hiphop_rnb": 45.52,
@@ -224,6 +264,16 @@
     },
     {
       "a": "elevenlabs_v25",
+      "b": "suno_61",
+      "cond_delta": 9.65,
+      "cond_t": 3.292,
+      "cond_p": 0.00235,
+      "kagn_delta": 12.98,
+      "kagn_t": 4.742,
+      "kagn_p": 4e-05
+    },
+    {
+      "a": "elevenlabs_v25",
       "b": "yue2_3b",
       "cond_delta": 9.65,
       "cond_t": 2.921,
@@ -254,6 +304,16 @@
     },
     {
       "a": "ace_xl",
+      "b": "suno_61",
+      "cond_delta": 3.54,
+      "cond_t": 1.218,
+      "cond_p": 0.2316,
+      "kagn_delta": 5.63,
+      "kagn_t": 1.816,
+      "kagn_p": 0.07878
+    },
+    {
+      "a": "ace_xl",
       "b": "yue2_3b",
       "cond_delta": 3.54,
       "cond_t": 1.079,
@@ -271,6 +331,16 @@
       "kagn_delta": 6.28,
       "kagn_t": 2.086,
       "kagn_p": 0.04535
+    },
+    {
+      "a": "lyria_4",
+      "b": "suno_61",
+      "cond_delta": 0.94,
+      "cond_t": 0.303,
+      "cond_p": 0.76382,
+      "kagn_delta": 2.93,
+      "kagn_t": 0.82,
+      "kagn_p": 0.41891
     },
     {
       "a": "lyria_4",
@@ -293,9 +363,29 @@
       "kagn_p": 0.31428
     },
     {
-      "a": "yue2_3b",
+      "a": "suno_61",
+      "b": "yue2_3b",
+      "cond_delta": -0.0,
+      "cond_t": -0.001,
+      "cond_p": 0.99958,
+      "kagn_delta": -4.6,
+      "kagn_t": -1.519,
+      "kagn_p": 0.13843
+    },
+    {
+      "a": "suno_61",
       "b": "lyria_35",
       "cond_delta": 8.08,
+      "cond_t": 3.061,
+      "cond_p": 0.0043,
+      "kagn_delta": 0.65,
+      "kagn_t": 0.254,
+      "kagn_p": 0.80115
+    },
+    {
+      "a": "yue2_3b",
+      "b": "lyria_35",
+      "cond_delta": 8.09,
       "cond_t": 2.653,
       "cond_p": 0.01247,
       "kagn_delta": 5.26,

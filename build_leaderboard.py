@@ -25,6 +25,7 @@ MODEL_NAMES = {
     "yue2_3b": "YuE2-3B (Symbolic ABC)",
     "lyria_4": "Google Lyria 4",
     "lyria_35": "Google Lyria 3.5",
+    "suno_61": "Suno 6.1",
     "suno_v45": "Suno v4.5",
     "suno_v5": "Suno v5",
     "udio_v15": "Udio v1.5",
