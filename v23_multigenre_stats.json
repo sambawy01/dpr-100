@@ -201,6 +201,86 @@
       }
     },
     {
+      "model_id": "diffrhythm_2",
+      "model": "DiffRhythm 2",
+      "n": 18,
+      "cond_mean": 51.21,
+      "cond_sd": 5.13,
+      "cond_ci95": 2.55,
+      "cond_best": 59.63,
+      "kagn_mean": 54.3,
+      "kagn_sd": 9.11,
+      "kagn_ci95": 4.53,
+      "kagn_best": 65.57,
+      "p1": 7.93,
+      "p2": 14.63,
+      "p3": 16.82,
+      "p4": 1.07,
+      "p5": 10.76,
+      "exact_key_hits": 0,
+      "rel_key_hits": 5,
+      "bpm_hits": 5,
+      "clip_hits": 0,
+      "mean_allan": 3.67,
+      "mean_pq": 7.71,
+      "genre_cond": {
+        "g1_deep_house": 55.11,
+        "g2_hiphop_rnb": 52.6,
+        "g3_afro_arabic": 57.16,
+        "g4_acoustic_pop": 49.25,
+        "g5_indie_rock": 47.56,
+        "g6_funk_neosoul": 45.57
+      },
+      "genre_kagn": {
+        "g1_deep_house": 63.73,
+        "g2_hiphop_rnb": 57.88,
+        "g3_afro_arabic": 62.16,
+        "g4_acoustic_pop": 55.18,
+        "g5_indie_rock": 41.83,
+        "g6_funk_neosoul": 45.03
+      }
+    },
+    {
+      "model_id": "minimax_music3",
+      "model": "MiniMax-Music 3",
+      "n": 18,
+      "cond_mean": 48.81,
+      "cond_sd": 7.55,
+      "cond_ci95": 3.76,
+      "cond_best": 65.08,
+      "kagn_mean": 50.52,
+      "kagn_sd": 7.54,
+      "kagn_ci95": 3.75,
+      "kagn_best": 72.88,
+      "p1": 7.83,
+      "p2": 11.16,
+      "p3": 14.42,
+      "p4": 0.99,
+      "p5": 14.4,
+      "exact_key_hits": 1,
+      "rel_key_hits": 4,
+      "bpm_hits": 1,
+      "clip_hits": 13,
+      "mean_allan": 1.55,
+      "mean_pq": 8.32,
+      "genre_cond": {
+        "g1_deep_house": 52.98,
+        "g2_hiphop_rnb": 47.08,
+        "g3_afro_arabic": 52.09,
+        "g4_acoustic_pop": 41.37,
+        "g5_indie_rock": 45.66,
+        "g6_funk_neosoul": 53.69
+      },
+      "genre_kagn": {
+        "g1_deep_house": 54.59,
+        "g2_hiphop_rnb": 47.52,
+        "g3_afro_arabic": 51.38,
+        "g4_acoustic_pop": 48.2,
+        "g5_indie_rock": 49.29,
+        "g6_funk_neosoul": 52.12
+      }
+    },
+    {
       "model_id": "lyria_35",
       "model": "Google Lyria 3.5",
       "n": 18,
@@ -238,6 +318,46 @@
         "g4_acoustic_pop": 48.16,
         "g5_indie_rock": 48.88,
         "g6_funk_neosoul": 48.22
+      }
+    },
+    {
+      "model_id": "heartmula_3b",
+      "model": "HeartMuLa-oss-3B",
+      "n": 18,
+      "cond_mean": 44.49,
+      "cond_sd": 6.32,
+      "cond_ci95": 3.15,
+      "cond_best": 57.94,
+      "kagn_mean": 46.99,
+      "kagn_sd": 7.17,
+      "kagn_ci95": 3.57,
+      "kagn_best": 62.97,
+      "p1": 7.98,
+      "p2": 8.39,
+      "p3": 13.06,
+      "p4": 0.96,
+      "p5": 14.11,
+      "exact_key_hits": 0,
+      "rel_key_hits": 2,
+      "bpm_hits": 1,
+      "clip_hits": 6,
+      "mean_allan": 2.05,
+      "mean_pq": 8.26,
+      "genre_cond": {
+        "g1_deep_house": 46.04,
+        "g2_hiphop_rnb": 44.94,
+        "g3_afro_arabic": 43.55,
+        "g4_acoustic_pop": 44.0,
+        "g5_indie_rock": 41.81,
+        "g6_funk_neosoul": 46.59
+      },
+      "genre_kagn": {
+        "g1_deep_house": 52.08,
+        "g2_hiphop_rnb": 46.23,
+        "g3_afro_arabic": 50.96,
+        "g4_acoustic_pop": 46.21,
+        "g5_indie_rock": 42.43,
+        "g6_funk_neosoul": 44.02
       }
     }
   ],
@@ -284,6 +404,26 @@
     },
     {
       "a": "elevenlabs_v25",
+      "b": "diffrhythm_2",
+      "cond_delta": 12.8,
+      "cond_t": 5.103,
+      "cond_p": 2e-05,
+      "kagn_delta": 11.86,
+      "kagn_t": 4.068,
+      "kagn_p": 0.00027
+    },
+    {
+      "a": "elevenlabs_v25",
+      "b": "minimax_music3",
+      "cond_delta": 15.19,
+      "cond_t": 5.373,
+      "cond_p": 1e-05,
+      "kagn_delta": 15.65,
+      "kagn_t": 5.888,
+      "kagn_p": 0.0
+    },
+    {
+      "a": "elevenlabs_v25",
       "b": "lyria_35",
       "cond_delta": 17.73,
       "cond_t": 6.254,
@@ -291,6 +431,16 @@
       "kagn_delta": 13.64,
       "kagn_t": 5.169,
       "kagn_p": 1e-05
+    },
+    {
+      "a": "elevenlabs_v25",
+      "b": "heartmula_3b",
+      "cond_delta": 19.52,
+      "cond_t": 7.351,
+      "cond_p": 0.0,
+      "kagn_delta": 19.18,
+      "kagn_t": 7.376,
+      "kagn_p": 0.0
     },
     {
       "a": "ace_xl",
@@ -324,6 +474,26 @@
     },
     {
       "a": "ace_xl",
+      "b": "diffrhythm_2",
+      "cond_delta": 6.69,
+      "cond_t": 2.699,
+      "cond_p": 0.01193,
+      "kagn_delta": 4.51,
+      "kagn_t": 1.384,
+      "kagn_p": 0.17563
+    },
+    {
+      "a": "ace_xl",
+      "b": "minimax_music3",
+      "cond_delta": 9.08,
+      "cond_t": 3.242,
+      "cond_p": 0.00272,
+      "kagn_delta": 8.29,
+      "kagn_t": 2.738,
+      "kagn_p": 0.01014
+    },
+    {
+      "a": "ace_xl",
       "b": "lyria_35",
       "cond_delta": 11.62,
       "cond_t": 4.137,
@@ -331,6 +501,16 @@
       "kagn_delta": 6.28,
       "kagn_t": 2.086,
       "kagn_p": 0.04535
+    },
+    {
+      "a": "ace_xl",
+      "b": "heartmula_3b",
+      "cond_delta": 13.41,
+      "cond_t": 5.103,
+      "cond_p": 2e-05,
+      "kagn_delta": 11.82,
+      "kagn_t": 3.97,
+      "kagn_p": 0.00041
     },
     {
       "a": "lyria_4",
@@ -354,13 +534,43 @@
     },
     {
       "a": "lyria_4",
+      "b": "diffrhythm_2",
+      "cond_delta": 4.09,
+      "cond_t": 1.503,
+      "cond_p": 0.14545,
+      "kagn_delta": 1.81,
+      "kagn_t": 0.488,
+      "kagn_p": 0.62902
+    },
+    {
+      "a": "lyria_4",
+      "b": "minimax_music3",
+      "cond_delta": 6.49,
+      "cond_t": 2.149,
+      "cond_p": 0.03957,
+      "kagn_delta": 5.59,
+      "kagn_t": 1.593,
+      "kagn_p": 0.12256
+    },
+    {
+      "a": "lyria_4",
       "b": "lyria_35",
       "cond_delta": 9.03,
       "cond_t": 2.982,
       "cond_p": 0.00551,
-      "kagn_delta": 3.59,
+      "kagn_delta": 3.58,
       "kagn_t": 1.025,
       "kagn_p": 0.31428
+    },
+    {
+      "a": "lyria_4",
+      "b": "heartmula_3b",
+      "cond_delta": 10.81,
+      "cond_t": 3.781,
+      "cond_p": 0.00075,
+      "kagn_delta": 9.12,
+      "kagn_t": 2.631,
+      "kagn_p": 0.01397
     },
     {
       "a": "suno_61",
@@ -374,6 +584,26 @@
     },
     {
       "a": "suno_61",
+      "b": "diffrhythm_2",
+      "cond_delta": 3.15,
+      "cond_t": 1.377,
+      "cond_p": 0.17911,
+      "kagn_delta": -1.12,
+      "kagn_t": -0.391,
+      "kagn_p": 0.69853
+    },
+    {
+      "a": "suno_61",
+      "b": "minimax_music3",
+      "cond_delta": 5.54,
+      "cond_t": 2.106,
+      "cond_p": 0.04271,
+      "kagn_delta": 2.66,
+      "kagn_t": 1.025,
+      "kagn_p": 0.31278
+    },
+    {
+      "a": "suno_61",
       "b": "lyria_35",
       "cond_delta": 8.08,
       "cond_t": 3.061,
@@ -381,6 +611,36 @@
       "kagn_delta": 0.65,
       "kagn_t": 0.254,
       "kagn_p": 0.80115
+    },
+    {
+      "a": "suno_61",
+      "b": "heartmula_3b",
+      "cond_delta": 9.87,
+      "cond_t": 4.034,
+      "cond_p": 0.00032,
+      "kagn_delta": 6.19,
+      "kagn_t": 2.437,
+      "kagn_p": 0.02025
+    },
+    {
+      "a": "yue2_3b",
+      "b": "diffrhythm_2",
+      "cond_delta": 3.15,
+      "cond_t": 1.147,
+      "cond_p": 0.26233,
+      "kagn_delta": 3.48,
+      "kagn_t": 1.091,
+      "kagn_p": 0.283
+    },
+    {
+      "a": "yue2_3b",
+      "b": "minimax_music3",
+      "cond_delta": 5.55,
+      "cond_t": 1.824,
+      "cond_p": 0.07783,
+      "kagn_delta": 7.26,
+      "kagn_t": 2.457,
+      "kagn_p": 0.01967
     },
     {
       "a": "yue2_3b",
@@ -391,6 +651,76 @@
       "kagn_delta": 5.26,
       "kagn_t": 1.788,
       "kagn_p": 0.08341
+    },
+    {
+      "a": "yue2_3b",
+      "b": "heartmula_3b",
+      "cond_delta": 9.87,
+      "cond_t": 3.426,
+      "cond_p": 0.00191,
+      "kagn_delta": 10.79,
+      "kagn_t": 3.716,
+      "kagn_p": 0.0008
+    },
+    {
+      "a": "diffrhythm_2",
+      "b": "minimax_music3",
+      "cond_delta": 2.4,
+      "cond_t": 1.114,
+      "cond_p": 0.27413,
+      "kagn_delta": 3.78,
+      "kagn_t": 1.357,
+      "kagn_p": 0.184
+    },
+    {
+      "a": "diffrhythm_2",
+      "b": "lyria_35",
+      "cond_delta": 4.94,
+      "cond_t": 2.283,
+      "cond_p": 0.02971,
+      "kagn_delta": 1.77,
+      "kagn_t": 0.641,
+      "kagn_p": 0.52627
+    },
+    {
+      "a": "diffrhythm_2",
+      "b": "heartmula_3b",
+      "cond_delta": 6.72,
+      "cond_t": 3.502,
+      "cond_p": 0.00136,
+      "kagn_delta": 7.31,
+      "kagn_t": 2.676,
+      "kagn_p": 0.01162
+    },
+    {
+      "a": "minimax_music3",
+      "b": "lyria_35",
+      "cond_delta": 2.54,
+      "cond_t": 1.005,
+      "cond_p": 0.32208,
+      "kagn_delta": -2.01,
+      "kagn_t": -0.805,
+      "kagn_p": 0.42627
+    },
+    {
+      "a": "minimax_music3",
+      "b": "heartmula_3b",
+      "cond_delta": 4.32,
+      "cond_t": 1.862,
+      "cond_p": 0.07159,
+      "kagn_delta": 3.53,
+      "kagn_t": 1.438,
+      "kagn_p": 0.15953
+    },
+    {
+      "a": "lyria_35",
+      "b": "heartmula_3b",
+      "cond_delta": 1.78,
+      "cond_t": 0.766,
+      "cond_p": 0.44942,
+      "kagn_delta": 5.54,
+      "kagn_t": 2.276,
+      "kagn_p": 0.02927
     }
   ]
 }
