@@ -1,6 +1,6 @@
 # DPR-100 ground-truth lab 0.1
 
-[Technical audit and Forge integration priorities](TEMPU-AUDIT.md) · [Raw observations](results/)
+[Technical audit and Forge integration priorities](TEMPU-AUDIT.md) · [Raw observations](results/) · [Proposed Beta 5 DAW validation plan](BETA5-PLAN.md)
 
 A synthetic diagnostic suite for the Beta 4 grid, Alpha 7 continuity and pitch components and Alpha 2 stereo translation. No model submissions, professional references, source masks, leaderboard scores or producer judgments enter this suite. It does not validate all seven pillars or measure DAW repair time.
 
