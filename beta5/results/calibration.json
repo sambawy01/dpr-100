@@ -1,0 +1,171 @@
+[
+  {
+    "case": "straight-90-16",
+    "bass_db": -3.000002861022949,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 940800,
+      "grid_frames": 940800,
+      "sha256": "f198ce921f4f3c06f080796e92ed4006e56ece310d89203c1dfcc537292b586e",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  },
+  {
+    "case": "straight-120-16",
+    "bass_db": -3.000001907348633,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 705600,
+      "grid_frames": 705600,
+      "sha256": "4796dd1e4cb18786faadef1303b2d15e2adf8deb498c89158377c85265d13787",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  },
+  {
+    "case": "straight-150-16",
+    "bass_db": -3.0000033378601074,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 564480,
+      "grid_frames": 564480,
+      "sha256": "54cc55ad452606bf6c7f2203a5f8431ed50e0a60702b2cabcc225716c941108a",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  },
+  {
+    "case": "static-90-16",
+    "bass_db": -2.999997615814209,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 940800,
+      "grid_frames": 940800,
+      "sha256": "7ae67be4e2e10892ead0c22554d5b5ce73c9b12266b95b884f3580b1a8d6f243",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  },
+  {
+    "case": "static-120-16",
+    "bass_db": -2.9999990463256836,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 705600,
+      "grid_frames": 705600,
+      "sha256": "918777808de1b19f34e634bf2becde101c3ee5358fc7409e99e4e17c6f8508bb",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  },
+  {
+    "case": "static-150-16",
+    "bass_db": -3.0000014305114746,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 564480,
+      "grid_frames": 564480,
+      "sha256": "717303476b067a4aaa640edb26da97e0d4eb71a6e50235b89758e73c8ec03058",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  },
+  {
+    "case": "swing-90-16",
+    "bass_db": -3.000002861022949,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 940800,
+      "grid_frames": 940800,
+      "sha256": "c19f20fc06591959b0d524f0f1341b0fd09c9c1080b2a8b9c743b162c5d6d600",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  },
+  {
+    "case": "swing-120-16",
+    "bass_db": -3.000001907348633,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 705600,
+      "grid_frames": 705600,
+      "sha256": "dc62fbc8d23058a8b31d2fbd9bb5694e72cd02b5f6e87a457d686611b19a1585",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  },
+  {
+    "case": "swing-150-16",
+    "bass_db": -3.0000033378601074,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 564480,
+      "grid_frames": 564480,
+      "sha256": "3012f101929ecb4004dcbc020f84568425dcaa4785e18cdfea005bb7bb0ab39e",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  },
+  {
+    "case": "broken-90-16",
+    "bass_db": -3.000002861022949,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 940800,
+      "grid_frames": 940800,
+      "sha256": "c070aafa32c130e0b3c02c4bc94d3ca5c1c5097e288073581cb21ca2b950f687",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  },
+  {
+    "case": "broken-120-16",
+    "bass_db": -3.000001907348633,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 705600,
+      "grid_frames": 705600,
+      "sha256": "5d94c980e71db3ec0c220757fcaae74825b974d5007a106dc8cc5390d0a7eb86",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  },
+  {
+    "case": "broken-150-16",
+    "bass_db": -3.0000033378601074,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 564480,
+      "grid_frames": 564480,
+      "sha256": "00a303ef6a4c491843f6ff1da25e1da40113c148d0f3092454fb2af317bdd4ac",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  },
+  {
+    "case": "straight-120-80",
+    "bass_db": -3.000001907348633,
+    "null_max": 0.0,
+    "loop": {
+      "start": 0,
+      "end": 705600,
+      "grid_frames": 705600,
+      "sha256": "092e0fea07c68a64c641357a188e2a5b30bfb9f1b3c6edfecdac8fd1b6457bbc",
+      "step": 0.0,
+      "drift_ms": 0.0
+    }
+  }
+]
