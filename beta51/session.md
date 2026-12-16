@@ -1,0 +1,9 @@
+# Independent producer session · 5.1
+
+Work alone in three sittings of eight files. Keep results private until both sheets are locked. Use a blank stereo session at 44.1 kHz. Disable auto-warp, automatic tempo, normalization, snapping and analysis overlays. Use a comfortable constant monitor level. Record DAW version and monitoring chain in setup.txt. Keep recordings private.
+
+1. Follow ratings.csv in order. Import each full FLAC at zero. Listen through. Do not search or compare notes. Mark recognized 1 if familiar, otherwise 0. Rate each presentation independently.
+2. Before editing, mark the first musically clear bar start in seconds from the file start. Allow silence and pickups. Mark two consecutive beats starting at or after 30 seconds, then two consecutive downbeats starting at or after 30 seconds. Use three decimals and record beats per bar. Enter confidence 2 clear, 1 tentative or 0 unknown for pulse and bars separately. Leave unsupported positions blank. Check middle and end and note changes or ambiguous alternatives.
+3. Judge readiness before repairs from 1 unusable, 2 extensive work, 3 multiple local fixes, 4 minor fix, 5 ready. Ignore taste, loudness, repetition, intentional swing and modulation.
+4. On copies, map the grid, loop eight bars, join two compatible sections, audition +5% tempo and +2 semitones separately, then check mono. Time only corrective actions, including manual grid corrections. Exclude creative changes, routine edits, listening and render waits. Record active seconds, 0 if none. Stop at 300 active seconds and mark unfinished 1 if unresolved, otherwise 0. Record issue locations, audible consequences and host limitations in notes.
+5. Save each row. Return ratings.csv and setup.txt privately. Do not share media or discuss the files before both forms are locked.

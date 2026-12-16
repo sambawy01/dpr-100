@@ -1,9 +1,12 @@
-from beta5.engine import SR,wave,reopen,bounce,require,sha
-from .grid import edits as plan
 import numpy as np
 
+from beta5.engine import SR, bounce, render, reopen, require, sha, wave
+
+from .grid import edits as plan
+
+
 def run(writer, x, key, events, meter, bpm, host=True):
-    bpm, edits = plan(events, meter,bpm)
+    bpm, edits = plan(events, meter, bpm)
     session = {
         "input_sha256": key,
         "frames": len(x),

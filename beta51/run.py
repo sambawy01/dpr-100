@@ -9,10 +9,10 @@ from pathlib import Path
 import numpy as np
 
 from beta2.replay import jobs, verify
-
 from beta5.engine import SR, require
-from .render import run
+
 from .grid import propose
+from .render import run
 
 
 def job(args):
@@ -40,9 +40,11 @@ def job(args):
         ]
     )
     x = np.frombuffer(raw, "<f4").reshape(-1, 2)
-    grid=propose(events,meter,host[0],host[1],x)
-    result=run(build_dawproject_bytes,x,key,grid['grid'],grid['meter'],grid['bpm'])
-    result['proposal']=grid
+    grid = propose(events, meter, host[0], host[1], x)
+    result = run(
+        build_dawproject_bytes, x, key, grid["grid"], grid["meter"], grid["bpm"]
+    )
+    result["proposal"] = grid
     (out / (key + ".json")).write_text(json.dumps(result, allow_nan=False))
     return key
 
@@ -67,9 +69,9 @@ def main(root, forge, out, host=None):
     start = time.monotonic()
     events = json.loads(Path("beta4/results/events.json").read_text())
     meters = {r["sha"]: int(r["meter"] or 0) for r in panel()}
-    n=json.loads(Path("beta2/results/evidence.json").read_text())
-    v=json.loads(Path("beta3/results/events.json").read_text())
-    batch = [(p, k, events[k], meters[k], out, (n[k],v[k])) for p, k, *_ in jobs(root)]
+    n = json.loads(Path("beta2/results/evidence.json").read_text())
+    v = json.loads(Path("beta3/results/events.json").read_text())
+    batch = [(p, k, events[k], meters[k], out, (n[k], v[k])) for p, k, *_ in jobs(root)]
     require(
         len(batch) == len(meters) == 201 and {r[1] for r in batch} == set(meters),
         "panel",
