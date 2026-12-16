@@ -78,7 +78,7 @@ def bars(t,p,down):
 def resolve(raw,low,p,down):
     raw=np.asarray(raw,float)
     t,d=phase(raw,low,p)
-    if d['phase']=='shifted' and bars(raw,p,down)['source'] == 'both':
+    if d['phase']=='shifted' and bars(raw,p,down)['source'] in ('both','accent'):
         t=raw
         d['phase']='conflict'
     b=bars(t,p,down) if d['phase']!='conflict' else dict(meter=None,rotation=None,source='unknown',anchors=[])
