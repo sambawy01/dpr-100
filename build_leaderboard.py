@@ -23,6 +23,7 @@ MODEL_NAMES = {
     "elevenlabs_v25": "ElevenLabs music_v2_5",
     "ace_xl": "ACE-Step 1.5 XL-Turbo (4B)",
     "yue2_3b": "YuE2-3B (Symbolic ABC)",
+    "lyria_4": "Google Lyria 4",
     "lyria_35": "Google Lyria 3.5",
     "suno_v45": "Suno v4.5",
     "suno_v5": "Suno v5",

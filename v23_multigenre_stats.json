@@ -81,6 +81,46 @@
       }
     },
     {
+      "model_id": "lyria_4",
+      "model": "Google Lyria 4",
+      "n": 18,
+      "cond_mean": 55.3,
+      "cond_sd": 10.35,
+      "cond_ci95": 5.15,
+      "cond_best": 77.61,
+      "kagn_mean": 56.11,
+      "kagn_sd": 12.84,
+      "kagn_ci95": 6.39,
+      "kagn_best": 77.61,
+      "p1": 8.0,
+      "p2": 17.32,
+      "p3": 14.92,
+      "p4": 0.47,
+      "p5": 14.59,
+      "exact_key_hits": 5,
+      "rel_key_hits": 12,
+      "bpm_hits": 10,
+      "clip_hits": 17,
+      "mean_allan": 4.57,
+      "mean_pq": 8.41,
+      "genre_cond": {
+        "g1_deep_house": 69.25,
+        "g2_hiphop_rnb": 51.4,
+        "g3_afro_arabic": 60.18,
+        "g4_acoustic_pop": 47.43,
+        "g5_indie_rock": 45.12,
+        "g6_funk_neosoul": 58.42
+      },
+      "genre_kagn": {
+        "g1_deep_house": 74.08,
+        "g2_hiphop_rnb": 56.4,
+        "g3_afro_arabic": 62.57,
+        "g4_acoustic_pop": 43.73,
+        "g5_indie_rock": 40.27,
+        "g6_funk_neosoul": 59.62
+      }
+    },
+    {
       "model_id": "yue2_3b",
       "model": "YuE2-3B (Symbolic ABC)",
       "n": 18,
@@ -174,6 +214,16 @@
     },
     {
       "a": "elevenlabs_v25",
+      "b": "lyria_4",
+      "cond_delta": 8.7,
+      "cond_t": 2.651,
+      "cond_p": 0.01215,
+      "kagn_delta": 10.05,
+      "kagn_t": 2.781,
+      "kagn_p": 0.00938
+    },
+    {
+      "a": "elevenlabs_v25",
       "b": "yue2_3b",
       "cond_delta": 9.65,
       "cond_t": 2.921,
@@ -194,6 +244,16 @@
     },
     {
       "a": "ace_xl",
+      "b": "lyria_4",
+      "cond_delta": 2.6,
+      "cond_t": 0.796,
+      "cond_p": 0.43168,
+      "kagn_delta": 2.7,
+      "kagn_t": 0.692,
+      "kagn_p": 0.4937
+    },
+    {
+      "a": "ace_xl",
       "b": "yue2_3b",
       "cond_delta": 3.54,
       "cond_t": 1.079,
@@ -211,6 +271,26 @@
       "kagn_delta": 6.28,
       "kagn_t": 2.086,
       "kagn_p": 0.04535
+    },
+    {
+      "a": "lyria_4",
+      "b": "yue2_3b",
+      "cond_delta": 0.94,
+      "cond_t": 0.272,
+      "cond_p": 0.78742,
+      "kagn_delta": -1.67,
+      "kagn_t": -0.435,
+      "kagn_p": 0.66641
+    },
+    {
+      "a": "lyria_4",
+      "b": "lyria_35",
+      "cond_delta": 9.03,
+      "cond_t": 2.982,
+      "cond_p": 0.00551,
+      "kagn_delta": 3.58,
+      "kagn_t": 1.025,
+      "kagn_p": 0.31428
     },
     {
       "a": "yue2_3b",
