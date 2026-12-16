@@ -18,7 +18,7 @@ The CPU pass verified hashes and decoded 162 AI tracks and 39 catalog references
 | Suno 6.1 | 8 | 87.07 | 87.07 | 18 | 3 |
 | DiffRhythm 2 | 9 | 68.70 | 68.70 | 8 | 3 |
 
-Only one Core score moved (+0.0121 for MiniMax, +0.000673 model mean). Suno's shifted grid was unscored because the original ensemble abstained. Timing carryovers total 13 AI and 12 catalog recordings. Reference win rates use equal artist weights. The 10,000-draw paired brief bootstrap independently samples takes per model, conditional on carryovers. The 95% interval for every adjacent gap spans zero. Check results/contrasts.csv. Six briefs cannot resolve close positions.
+Only one Core score moved (+0.0121 for MiniMax, +0.000673 model mean). Suno's shifted grid was unscored because the original ensemble abstained. Timing carryovers total 13 AI and 12 catalog recordings. Reference win rates use equal artist weights. The 10,000-draw paired brief bootstrap independently samples takes per model, conditional on carryovers. Seven of eight adjacent 95% intervals span zero. Only Suno over DiffRhythm excludes zero (+11.11 to +26.69). Check results/contrasts.csv. Six briefs cannot resolve close positions.
 
 ## Decisions and limits
 
