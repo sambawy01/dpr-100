@@ -1,0 +1,7 @@
+defect,metric,rho,first_rise_from_zero,inversions
+beat_jitter_bound_ms,grid_p90_ms,1.0,16.0,0
+dc_linear,dc_linear,1.0,0.001,0
+dropout_ms,gap_pct,0.9411239481143202,30.0,0
+impulses,events,1.0,1.0,0
+phase_deg,cancellation_db,0.9411239481143202,108.0,0
+pitch_modulation_cents,tail_curvature_cents,1.0,8.0,0
