@@ -1,0 +1,8 @@
+block,depth,n,a6,a6_charged,a7,a7_charged,original_a6,original_a6_charged,original_a7,original_a7_charged
+equal_width,cut,648,639,27,648,648,2,2,2,2
+fixed,cut,648,641,21,648,648,0,0,0,0
+randomized,12,648,491,491,491,491,1,1,1,1
+randomized,18,648,624,624,624,624,1,1,1,1
+randomized,24,648,642,642,642,642,1,1,1,1
+randomized,cut,648,646,646,648,648,1,1,1,1
+single_channel,cut,648,6,6,648,648,0,0,0,0
