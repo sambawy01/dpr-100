@@ -1,5 +1,6 @@
 """Regression fixtures and expanded musical controls, known beats as in Alpha 4."""
 import sys
+from multiprocessing import Pool
 from pathlib import Path
 import numpy as np
 from scipy.signal import resample_poly
@@ -38,18 +39,34 @@ def controls():
         for name,gain in [('dry',np.ones(len(t))),
                           ('sidechain',1-.85*np.exp(-(t%.5)*14)),
                           ('gate',((t%.5)<.46).astype(float)),
-                          ('tremolo',.6+.4*np.sin(2*np.pi*6*t))]:
+                          ('tremolo',.6+.4*np.sin(2*np.pi*6*t)),
+                          ('mild_tremolo',.85+.15*np.sin(2*np.pi*6*t))]:
             yield 'fx'+str(root),name,a*gain.astype('f')[:,None]
+
+
+def trial(args):
+    group,case,a=args
+    try:
+        return group,case,evaluate(a)
+    except ValueError as exc:
+        if str(exc)!='insufficient pitch evidence':
+            raise
+        return group,case,None
 
 
 def screen():
     base={}
-    for group,case,a in controls():
-        parts=evaluate(a)
-        y=core(parts)
-        ref=base.setdefault(group,y)
-        yield dict(group=group,case=case,score=y,delta=y-ref,within=int(abs(y-ref)<=2),
-                   additive=sum(parts.values()),**parts)
+    with Pool(3) as pool:
+        for group,case,parts in pool.imap(trial,controls()):
+            print(group,case,flush=True)
+            if parts is None:
+                yield dict(group=group,case=case,status='insufficient pitch evidence',
+                           score=None,delta=None,within=None,additive=None)
+                continue
+            y=core(parts)
+            ref=base.setdefault(group,y)
+            yield dict(group=group,case=case,status='scored',score=y,delta=y-ref,
+                       within=int(abs(y-ref)<=2),additive=sum(parts.values()),**parts)
 
 
 if __name__=='__main__':
