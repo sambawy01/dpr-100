@@ -31,3 +31,9 @@ The full-length timing fixture uses 120 BPM, silence from 80 to 96 seconds and k
 2. Add annotated full songs and static chord, repeated loop, missing chorus and intentional half-time controls. Verify detector confidence before scoring.
 3. Evaluate the seven Core pillars with separate control, multitrack and reliability reports. Freeze candidate metrics before testing on fresh briefs.
 4. Validate against blinded producer repair time and acceptance before publishing grade thresholds.
+
+## Released nine-model pilot
+
+Run `python -m pilot.release ../release` against a local directory containing the ten published ZIPs and the GitHub API release metadata saved as release.json for tag v2.3-162songs. Use a dedicated directory outside the checkout. The command writes normalized filenames under mixes/ and inventory.json alongside the archives. It preserves audio bytes. The release archive order is specific to this tag.
+
+The checked-in v23-162.json records the first verified inventory. Match by ID and SHA-256, since duration estimates may vary by decoder. It includes five short deliveries and three measured durations absent from the legacy cards. The inputs are 90 MP3, 54 PCM WAV and 18 FLAC files. Encoding is confounded with model, so report delivery format alongside signal integrity metrics. The legacy scores are for reconciliation only and must be withheld from v3 feature extraction and producer review.
