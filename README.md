@@ -1,3 +1,7 @@
+**DPR-100 v3 research branch** · [Desktop and Colab setup](DESKTOP.md) · [Experiment history](docs/EXPERIMENTS.md) · [Test register](docs/TESTS.md) · [Beta 5.1 results](beta51/results/summary.csv)
+
+The original leaderboard below is retained for historical reproduction.
+
 # VOXA DPR-100 — DAW Production Readiness Benchmark (`v2.3`)
 
 **DPR-100** is VOXA Audio Lab's open-source audio metrology benchmark for measuring whether AI-generated music is genuinely **DAW-production ready** — beat-locked, harmonically consistent, structurally coherent, free of True-Peak clipping, and multitrack-ready over full `150 s` multi-section arrangements.

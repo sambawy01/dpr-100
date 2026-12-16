@@ -4,3 +4,17 @@ __pycache__/
 
 # Full recordings and private generation metadata
 /pilot_data/
+
+# Keep Colab state and participant data local
+.colab*
+colab-state/
+**/PRIVATE.csv
+**/ratings.csv
+**/decoded-private.csv
+*.flac
+*.wav
+*.mp3
+*.zip
+*.jsonl.gz
+.env*
+.venv*/
