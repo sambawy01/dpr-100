@@ -17,8 +17,10 @@ def report(raw,out):
             sha,path=line.split(maxsplit=1)
             verify(Path(path),sha)
     inv={r['id']:r['sha256'] for r in json.loads(Path('pilot/v23-162.json').read_text())}
+    evidence={}
     def evaluate(r,sha,identity):
         v=json.loads((raw/(sha+'.json')).read_text())
+        evidence[sha]=v
         s=score(v['times'],v['clock'])
         parts={k:float(r[k]) for k in DOMAINS}
         if abs(parts['timing']-s['fixed'])>1e-7 or abs(core(parts)-float(r.get('core7',r.get('core'))))>1e-7:
@@ -52,6 +54,7 @@ def report(raw,out):
     if any(a['track']!=b['track'] or abs(a['ref1']-float(b['relative']))>1e-7
            for a,b in zip(rows,prior,strict=True)):
         raise ValueError('reference drift')
+    (out/'evidence.json').write_text(json.dumps(evidence,sort_keys=True,allow_nan=False,indent=1)+'\n')
     write_csv(out/'tracks.csv',rows)
     write_csv(out/'references.csv',refs)
     means={k:cube(k).mean((1,2)) for k in [*draws,'half','macLeod','buckley','fixed','adaptive']}

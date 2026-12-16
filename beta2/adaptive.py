@@ -35,18 +35,22 @@ def score(times,c):
     # Missing beats are ambiguous. Test the phase of their return separately.
     gap=dt>1.4*period
     gap_shift=np.zeros(len(dt),dtype=bool)
-    for i in np.flatnonzero(gap):
+    # Consecutive missed detections can split one slip over several intervals.
+    starts=np.flatnonzero(gap & ~np.r_[False,gap[:-1]])
+    ends=np.flatnonzero(gap & ~np.r_[gap[1:],False])+1
+    for i,j in zip(starts,ends):
         # Estimate expected elapsed time from adjacent single intervals.
-        near=dt[max(0,i-8):i+9]
+        near=dt[max(0,i-8):j+8]
         neighbors=near[(near>.6*period)&(near<1.4*period)]
         if len(neighbors)<6:
             continue  # Already excluded from the supported windows.
         nearby=np.median(neighbors)
-        count=round(dt[i]/nearby)
+        elapsed=t[j]-t[i]
+        count=round(elapsed/nearby)
         if count>4:
             nearby=period  # Avoid compounding local quantization over long gaps.
-            count=round(dt[i]/period)
-        gap_shift[i]=abs(dt[i]-count*nearby)>.08+1e-8
+            count=round(elapsed/period)
+        gap_shift[i]=abs(elapsed-count*nearby)>.08+1e-8
     abrupt=int(np.sum(jump & ~gap[8:-8])+gap_shift.sum())
     if spread is None or usable.mean()<.65 or c['coverage']<.75:
         reason='insufficient_support'
