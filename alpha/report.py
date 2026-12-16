@@ -15,7 +15,7 @@ def rank(x):
 
 def write_csv(path,rows):
     with path.open('w',newline='') as f:
-        writer=csv.DictWriter(f,fieldnames=list(rows[0]))
+        writer=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n')
         writer.writeheader()
         writer.writerows(rows)
 
@@ -78,6 +78,17 @@ def build(raw,out):
                               ('exclude_pillar',list(WEIGHTS),drop)]:
         write_csv(out/(name+'.csv'),[dict(scenario=lab,**dict(zip(models,np.round(v,3))))
                                     for lab,v in zip(labels,vals)])
+    # Diagnostic subsets retain equal brief weights when each cell is represented.
+    filtered=[]
+    for label,keep in [
+        ('>=110s',lambda d:d['duration']>=110),
+        ('clock evidence',lambda d:d['coverage']>=.8 and d['meter']>=.5)]:
+        for m in models:
+            groups=[[r['alpha'] for r in rows if r['model']==m and r['genre']==g
+                     and keep(details[r['track']])] for g in genres]
+            value=np.mean([np.mean(group) for group in groups]) if all(groups) else None
+            filtered.append(dict(scenario=label,model=m,kept=sum(map(len,groups)),alpha=value))
+    write_csv(out/'subsets.csv',filtered)
     comparisons=[]
     for i in range(len(models)):
         for j in range(i):

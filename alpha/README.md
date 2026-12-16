@@ -18,6 +18,7 @@ python -m unittest discover -s tests -v
 python -m pilot.release ../release
 python -m alpha.beats ../release/mixes ../models ../cache3
 python -m alpha.extract ../release/mixes ../cache3 ../raw3 2
+python -m alpha.verify ../cache3 ../raw3
 python -m alpha.report ../raw3 ../report3
 ```
 

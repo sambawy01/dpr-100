@@ -1,0 +1,19 @@
+scenario,model,kept,alpha
+>=110s,ace_xl,18,88.07890099269714
+>=110s,diffrhythm_2,18,81.43634014410453
+>=110s,elevenlabs_v25,18,89.72115393510869
+>=110s,heartmula_3b,15,86.42778733172652
+>=110s,lyria_35,16,88.95303108181984
+>=110s,lyria_4,18,87.22162363888206
+>=110s,minimax_music3,18,83.01177102568657
+>=110s,suno_61,18,83.64954031918803
+>=110s,yue2_3b,18,87.7162805113267
+clock evidence,ace_xl,18,88.07890099269714
+clock evidence,diffrhythm_2,14,
+clock evidence,elevenlabs_v25,18,89.72115393510869
+clock evidence,heartmula_3b,18,86.42573208152612
+clock evidence,lyria_35,18,89.17566181185488
+clock evidence,lyria_4,18,87.22162363888206
+clock evidence,minimax_music3,17,83.22579417590346
+clock evidence,suno_61,18,83.64954031918803
+clock evidence,yue2_3b,18,87.7162805113267
