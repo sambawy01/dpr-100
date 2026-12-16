@@ -22,7 +22,9 @@ def timing(logits, mel):
     spans = (times[8:]-times[:-8])/(indices[8:]-indices[:-8])
     period = np.median(spans)
     regular = abs(spans-period)<.08*period
-    period = np.mean(spans[regular])
+    # Spans crossing a break would absorb part of the return offset.
+    contiguous = regular & (indices[8:]-indices[:-8]==8)
+    period = np.mean(spans[contiguous]) if contiguous.sum()>=4 else period
     residual = times-indices*period
     err = 1000*(residual-np.median(residual))
     # Phase against one clock, with no local refit.
