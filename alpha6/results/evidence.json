@@ -1034,8 +1034,8 @@
    {
     "depth": 9.47355764503227,
     "ms": 8253,
-    "train": false,
-    "units": 0.0023841949961232764,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -1076,15 +1076,15 @@
    {
     "depth": 10.045578593790943,
     "ms": 9772,
-    "train": false,
-    "units": 0.004594516895125415,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
     "depth": 8.086637986977799,
     "ms": 9984,
-    "train": false,
-    "units": 8.241840738401443e-06,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -1104,8 +1104,8 @@
    {
     "depth": 10.223716882251113,
     "ms": 11355,
-    "train": false,
-    "units": 0.0054295832780484965,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -1118,8 +1118,8 @@
    {
     "depth": 8.278046608770124,
     "ms": 11726,
-    "train": false,
-    "units": 8.488729941918084e-05,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -1132,8 +1132,8 @@
    {
     "depth": 9.309911648674017,
     "ms": 12002,
-    "train": false,
-    "units": 0.0018840460804748702,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -1153,8 +1153,8 @@
    {
     "depth": 8.078084032908547,
     "ms": 13447,
-    "train": false,
-    "units": 6.694713311017852e-06,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -1167,29 +1167,29 @@
    {
     "depth": 10.283058140549235,
     "ms": 14206,
-    "train": false,
-    "units": 0.006398769433848846,
+    "train": true,
+    "units": 0.0,
     "width": 5
    },
    {
     "depth": 8.70284716828128,
     "ms": 14331,
-    "train": false,
-    "units": 0.0005424120275615849,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
     "depth": 10.518507081120212,
     "ms": 14466,
-    "train": false,
-    "units": 0.006964562895891774,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
     "depth": 11.207400416780915,
     "ms": 14574,
-    "train": false,
-    "units": 0.011295718864928375,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -1202,8 +1202,8 @@
    {
     "depth": 11.264972425025825,
     "ms": 14835,
-    "train": false,
-    "units": 0.011704868735440958,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -1230,8 +1230,8 @@
    {
     "depth": 9.151222337874263,
     "ms": 17147,
-    "train": false,
-    "units": 0.0014552108629842977,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -1244,8 +1244,8 @@
    {
     "depth": 10.205605799906742,
     "ms": 17570,
-    "train": false,
-    "units": 0.005341500858104809,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -1286,15 +1286,15 @@
    {
     "depth": 11.149809827082393,
     "ms": 19706,
-    "train": false,
-    "units": 0.010893719272952318,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
     "depth": 9.402072846158688,
     "ms": 19888,
-    "train": false,
-    "units": 0.0021584831817855043,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -1321,8 +1321,8 @@
    {
     "depth": 8.06228777793235,
     "ms": 20696,
-    "train": false,
-    "units": 4.260035206737691e-06,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -1405,8 +1405,8 @@
    {
     "depth": 9.562931840782653,
     "ms": 24951,
-    "train": false,
-    "units": 0.0026821779635170474,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -2091,8 +2091,8 @@
    {
     "depth": 9.480553553735897,
     "ms": 143955,
-    "train": false,
-    "units": 0.0024068872944573313,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -2105,8 +2105,8 @@
    {
     "depth": 9.46453869506258,
     "ms": 144344,
-    "train": false,
-    "units": 0.002355099248417063,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -2119,15 +2119,15 @@
    {
     "depth": 9.09985275460637,
     "ms": 144723,
-    "train": false,
-    "units": 0.0013282401560987121,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
     "depth": 9.766227581001433,
     "ms": 145131,
-    "train": false,
-    "units": 0.0034253175277037884,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -2167,10 +2167,10 @@
    }
   ],
   "narrow": [],
-  "performance": 9.547782344280684,
+  "performance": 9.598690652849182,
   "seconds": 150.04733333333334,
   "sha": "d0e3115b0acbbd0908879fc64dc988dafd729355295523ee6707bf3987af505e",
-  "units_per_minute": 0.2841817959896442
+  "units_per_minute": 0.2508525558316826
  },
  "g2_hiphop_rnb__elevenlabs_v25__t2": {
   "events": [
@@ -7074,8 +7074,8 @@
    {
     "depth": 10.183038919360978,
     "ms": 2555,
-    "train": false,
-    "units": 0.0052327558158303525,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -7123,8 +7123,8 @@
    {
     "depth": 11.690087612299884,
     "ms": 7181,
-    "train": false,
-    "units": 0.014951365810590932,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -7151,8 +7151,8 @@
    {
     "depth": 12.730616274696775,
     "ms": 11804,
-    "train": false,
-    "units": 0.024572138545880858,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -7221,8 +7221,8 @@
    {
     "depth": 10.679653839474533,
     "ms": 16425,
-    "train": false,
-    "units": 0.007884331975967579,
+    "train": true,
+    "units": 0.0,
     "width": 4
    },
    {
@@ -7486,10 +7486,10 @@
    }
   ],
   "narrow": [],
-  "performance": 9.580975452719354,
+  "performance": 9.618769623347207,
   "seconds": 128.35866666666666,
   "sha": "ebd13829e63e98f84bfc84c2b5aa07b9490151aa88a1bf73724838a2780bd6df",
-  "units_per_minute": 0.2624103668870465
+  "units_per_minute": 0.23780403830077126
  },
  "g6_funk_neosoul__yue2_3b__t3": {
   "events": [

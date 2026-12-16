@@ -1,9 +1,9 @@
 block,depth,width,n,alpha5,alpha6,charged,original_alpha5,original_alpha6,original_charged
-fixed,cut,all,648,599,641,89,0,0,0
-fixed,cut,5,162,143,161,23,0,0,0
-fixed,cut,10,162,152,160,22,0,0,0
-fixed,cut,20,162,155,159,21,0,0,0
-fixed,cut,50,162,149,161,23,0,0,0
+fixed,cut,all,648,599,641,21,0,0,0
+fixed,cut,5,162,143,161,6,0,0,0
+fixed,cut,10,162,152,160,5,0,0,0
+fixed,cut,20,162,155,159,4,0,0,0
+fixed,cut,50,162,149,161,6,0,0,0
 randomized,12,all,648,17,491,491,0,1,1
 randomized,12,5,162,0,149,149,0,0,0
 randomized,12,10,162,0,149,149,0,1,1

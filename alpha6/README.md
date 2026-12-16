@@ -2,16 +2,15 @@
 
 [Results](results/README.md) · [Track measurements](results/tracks.csv) · [Model comparison](results/comparison.csv) · [Paired contrasts](results/contrasts.csv)
 
-This development profile asks how a delivered stereo mix behaves when imported into a fixed-clock 4/4 session. The Alpha 5 snapshot is tagged `v3-alpha5-baseline` at ec287b7. [Hashes](baseline.sha256) and earlier manifests protect the inputs. Commit ac4fc2d fixes the detector, pooling rule and initial lab before the final model comparison. Development saw previous results and preliminary unlabelled detector outputs. After encountering insufficient observations in the tremolo test we added explicit abstentions and a milder test. No ranking weights or thresholds changed in response.
+This development profile asks how a delivered stereo mix behaves when imported into a fixed-clock 4/4 session. The Alpha 5 snapshot is tagged `v3-alpha5-baseline` at ec287b7. [Hashes](baseline.sha256) and earlier manifests protect the inputs. Commit ac4fc2d fixes the detector, pooling rule and initial lab before the final model comparison. Development saw previous results and preliminary unlabelled detector outputs. After encountering insufficient observations in the tremolo test we added explicit abstentions and a milder test. The initial candidate is archived at bef5fb2. It failed seven aesthetic screens. Its RMS pooling amplified modest losses even near perfect scores. Simple train detection also misread interleaved repeating parts. Commit 07b0386 fixes the revised method before the second comparison. Extra probes at two new nominal roots were defined there. The original screens influenced development. Even the new roots share the same synthesis code.
 
 ## Core
 
 For each delivery, let b be the seven existing pillar caps (20 timing, 15 harmony, 15 structure, 15 signal, 12 mix, 10 performance continuity, 13 editing). Let x be each raw pillar contribution. The score is
 
-    loss_i = 1 − x_i / b_i
-    Core6 = 100 × (1 − sqrt(sum_i (b_i / 100) × loss_i²))
+    Core6 = 100 × product_i (x_i / b_i) ^ (b_i / 100)
 
-Compute track scores before averaging. This is a weighted root mean square of fractional losses. It preserves the endpoints, monotonicity and scores for equal fractional losses. More concentrated weaknesses carry more risk at the same additive total. For instance, total failure on the 12-point mix pillar costs 34.64 points with all other pillars perfect. The old caps therefore represent weights, not maximum deductions. This is an explicit design judgment. A sparse but inaccurate detector can be amplified. No percentile mapping, fitted brand coefficients, target score distribution or empirically justified pass mark.
+Compute this weighted geometric mean for each track, then average tracks. It preserves monotonicity and scores for equal fractional losses. Near perfect scores the change relative to adding points is small. At a fixed additive total, a severe weakness carries greater weight. A zero pillar forces a zero score. Insufficient evidence is a separate failure status. The caps therefore serve as weights and do not bound individual deductions. This is an engineering judgment. No percentile mapping, fitted brand coefficients, target score distribution or empirically justified pass mark.
 
 The primary score uses original measurements before repair allowances. Preserve the previous repair policy as a secondary scenario. The [comparison](results/comparison.csv) includes the following successive changes and counterfactuals.
 
@@ -20,10 +19,10 @@ The primary score uses original measurements before repair allowances. Preserve 
 | core5 | Frozen sum after the selected repairs |
 | delivered5 | Same sum before repairs |
 | additive6 | Change continuity only on the delivered sum |
-| core6 | Pool delivered losses by weighted RMS |
-| rms_prepared | Same RMS with the old selected repairs and their costs |
-| rms_old_continuity | Same RMS with old continuity |
-| intermediate and strict | Loss power means with exponents 1.5 and 3 |
+| core6 | Weighted geometric mean of delivered fractional readiness |
+| geo_prepared | Same geometric mean with the old selected repairs and their costs |
+| geo_old_continuity | Same geometric mean with old continuity |
+| intermediate, rms and strict | 100 times one minus the budget-weighted power mean of fractional losses with exponents 1.5, 2 and 3 |
 | half_rate and double_rate | Vary the measured continuity burden by ½ and 2 |
 | charge_trains | Include all repeated broadband candidates |
 | c6 | Recomputed unchanged DPR-C from the ten stored controls using the same 94-point budget |
@@ -38,7 +37,7 @@ All original recordings are verified and decoded in full. Regenerate Alpha 5 tra
     R = (sum of nonperiodic events + 0.5 × remaining narrow events) / minutes
     performance = 10 / (1 + R/6)
 
-Narrow events within 90 ms of a broadband candidate are deduplicated. Mark sequences of four or more evenly spaced broadband events as ambiguous when successive intervals have range at most the larger of 5 ms and 2% of the median. Preserve flags for review and omit their broadband penalty in the primary score. This can protect deliberate gating and can miss repeated technical damage. Irregular creative gating may still trigger penalties. The 6-unit half-credit anchor stays fixed. Using a linear rate inside the denominator gives isolated events more influence. Soft evidence can come from musical articulation. Detector values are hypotheses about risk, without verified repair minutes or producer acceptance.
+Narrow events within 90 ms of a broadband candidate are deduplicated. Mark sequences of four or more evenly spaced broadband events as ambiguous when successive intervals have range at most the larger of 5 ms and 2% of the median. Also mark interleaved repeats whose third and fourth onsets are within 12 ms of the first interval extrapolated (up to 8 seconds per interval). Preserve flags for review and omit their broadband penalty in the primary score. This can protect deliberate gating and can miss repeated technical damage. Irregular creative gating may still trigger penalties. The 6-unit half-credit anchor stays fixed. Using a linear rate inside the denominator gives isolated events more influence. Soft evidence can come from musical articulation. Detector values are hypotheses about risk, without verified repair minutes or producer acceptance.
 
 ## Validation design
 
