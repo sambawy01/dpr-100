@@ -38,9 +38,9 @@ def audit(out):
     for skip,w in DOMAINS.items():
         means=[]
         for m in models:
-            losses=[sum(v*(1-float(r[k])/v)**2 for k,v in DOMAINS.items() if k!=skip)
+            values=[np.prod([(float(r[k])/v)**(v/(100-w)) for k,v in DOMAINS.items() if k!=skip])
                     for r in tracks if r['model']==m]
-            means.append(100*(1-np.sqrt(np.array(losses)/(100-w)).mean()))
+            means.append(100*np.mean(values))
         for m,score,place in zip(models,means,rank(np.array(means))):
             table.append(dict(omit=skip,model=m,score=score,rank=place))
     write_csv(out/'omit.csv',table)

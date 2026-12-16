@@ -62,7 +62,7 @@ def panel(root):
         rows.append(dict(track=key,model=previous['model'],brief=previous['brief'],
             core5=sum(prepared.values()),delivered5=sum(delivered.values()),additive6=sum(parts.values()),
             core6=y,c6=c,old_continuity=v['performance'],**parts,
-            rms_old_continuity=core(delivered),rms_prepared=core(dict(prepared,performance=parts['performance'])),
+            rms=core(parts,2),geo_old_continuity=core(delivered),geo_prepared=core(dict(prepared,performance=parts['performance'])),
             intermediate=core(parts,1.5),strict=core(parts,3),
             half_rate=core(dict(parts,performance=10/(1+rate/12))),
             double_rate=core(dict(parts,performance=10/(1+rate/3))),
@@ -80,8 +80,8 @@ def publish(rows,out):
         raise ValueError('unbalanced')
     def cube(k):
         return np.asarray([r[k] for r in rows]).reshape(9,6,3)
-    fields=['core5','delivered5','additive6','core6','c6','rms_old_continuity',
-            'rms_prepared','intermediate','strict','half_rate','double_rate','charge_trains']
+    fields=['core5','delivered5','additive6','core6','c6','rms','geo_old_continuity',
+            'geo_prepared','intermediate','strict','half_rate','double_rate','charge_trains']
     z={k:cube(k).mean(axis=(1,2)) for k in fields}
     y=z['core6']
     draws=resample(cube('core6'))

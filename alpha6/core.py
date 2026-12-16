@@ -7,10 +7,12 @@ from alpha4.report import DOMAINS
 MS = SR // 1000
 
 
-def core(parts, exponent=2):
+def core(parts, exponent=None):
     """Power mean of fractional losses, retaining the seven budget shares."""
     if set(parts) != set(DOMAINS) or not all(0 <= parts[k] <= w for k,w in DOMAINS.items()):
         raise ValueError('invalid pillar')
+    if exponent is None:
+        return 100 * np.prod([(parts[k]/w)**(w/100) for k,w in DOMAINS.items()])
     loss = sum(w / 100 * (1 - parts[k]/w)**exponent for k,w in DOMAINS.items())
     return 100 * (1 - loss**(1/exponent))
 
@@ -60,6 +62,17 @@ def repeated(times):
         periods=np.diff(times[i:i+4])
         if np.ptp(periods)<=max(5,.02*np.median(periods)):
             marked.update(range(i,i+4))
+    # Polyphonic arrangements interleave events. Look for a recurring phase
+    # within a bar or phrase even when other valleys fall between its repeats.
+    stamps = np.asarray(times)
+    for i,t in enumerate(times):
+        for j in range(i+1,len(times)):
+            step = times[j]-t
+            if step>8000 or t+3*step>times[-1]+12:
+                break
+            peers = [np.argmin(abs(stamps-(t+n*step))) for n in (2,3)]
+            if all(abs(times[k]-t-n*step)<=12 for n,k in zip((2,3),peers)):
+                marked.update([i,j,*peers])
     return marked
 
 

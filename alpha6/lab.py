@@ -33,6 +33,10 @@ def evaluate(a):
 
 def controls():
     yield from pairs()
+    # Extra roots outside the original controls for a fresh regression check.
+    for root in (375,465):
+        for case in ('loop','progression','evolving','swing','sparse','dense','wide','quiet','room','saturation'):
+            yield f'check{root}',case,fixture(root,case)
     for root in (352,400,440):
         a=fixture(root,'loop')
         t=np.arange(len(a))/SR
