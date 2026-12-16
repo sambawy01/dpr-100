@@ -52,3 +52,11 @@ class Signal7(unittest.TestCase):
             continuity(x,[])
         with self.assertRaises(ValueError):
             pitch(x)
+
+    def test_smooth_cycles(self):
+        t=np.arange(8*SR)/SR
+        dry=np.random.default_rng(130).normal(size=(len(t),2))*.1
+        wet=dry*(.5-.5*np.cos(2*np.pi*5*t))[:,None]
+        result=continuity(wet.astype('f'),[])
+        self.assertGreater(sum(e['fade'] for e in result['events']),8)
+        self.assertGreater(result['performance'],9.5)

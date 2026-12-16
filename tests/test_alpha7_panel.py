@@ -78,3 +78,18 @@ class Alpha7Panel(unittest.TestCase):
                 self.assertEqual(int(r['within']),abs(float(r['delta']))<=2)
             if r['case']=='tremolo':
                 self.assertEqual(r['within'],'1')
+
+    def test_deep_and_periodic(self):
+        rows=read(OUT/'neutrality.csv')
+        deep=[v for v in rows if v['case']=='deep']
+        self.assertEqual(len(deep),2)
+        self.assertTrue(all(row['within']=='1' for row in deep))
+        series=read(OUT/'envelopes.csv')
+        self.assertEqual(len(series),32)
+        for r in series:
+            if r['case'].endswith('mute'):
+                self.assertEqual(r['targets'],r['matches'])
+            else:
+                self.assertGreaterEqual(float(r['continuity']),8)
+        fixed=next(r for r in read(OUT/'localization.csv') if r['block']=='fixed')
+        self.assertGreater(int(fixed['a7_charged']),.95*int(fixed['n']))
