@@ -81,3 +81,18 @@ class Alpha2(unittest.TestCase):
         self.assertFalse(faults(a,SR)['impulses_s'])
         a[SR//2]=.8
         self.assertEqual(faults(a,SR)['impulses_s'],[.5])
+
+    def test_repeat_cuts_and_quiet_break(self):
+        sr=12000
+        t=np.arange(2*sr)/sr
+        loop=.25*(np.sin(440*2*np.pi*t)+np.sin(467*2*np.pi*t))
+        a=np.repeat(np.tile(loop,40)[:,None],2,axis=1)
+        a[32*sr:40*sr]=0
+        self.assertEqual(faults(a,sr)['impulses_s'],[])
+        self.assertLess(cuts(a,sr,np.arange(0,80,2))['loss_db'],.01)
+
+    def test_false_neural_grid_flag(self):
+        t=np.arange(0.,100.,.5)
+        c=analyze(t,t[::4],np.zeros(int(101/DT)),100)
+        self.assertFalse(c['pulse_support'])
+        self.assertTrue(c['uncertain'])
