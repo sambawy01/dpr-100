@@ -1,0 +1,30 @@
+{
+  "voxa": "557ced69e311e1ba13e497df64255f4a92023dae",
+  "stems": 6,
+  "ampersand_xml_parses": false,
+  "stereo": {
+    "score": 65.0,
+    "grade": "C",
+    "true_peak_dbtp": -5.97,
+    "lufs": -22.7,
+    "sub_corr": 0.993,
+    "bpm": null,
+    "keyscale": "",
+    "native_multitrack": false,
+    "clipped": false
+  },
+  "flag_only": {
+    "score": 76.5,
+    "grade": "B",
+    "true_peak_dbtp": -5.97,
+    "lufs": -22.7,
+    "sub_corr": 0.993,
+    "bpm": null,
+    "keyscale": "",
+    "native_multitrack": true,
+    "clipped": false
+  },
+  "known_peak_dbfs": 0,
+  "reported_peak": -39.99,
+  "float32_supported": false
+}

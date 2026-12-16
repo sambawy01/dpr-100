@@ -1,0 +1,340 @@
+{
+  "straight-90-16": {
+    "sha256": {
+      "kick.wav": "faf9627c0163d22bb22b7b8fd690c3d235b06946c88f70906e2fc23977403c97",
+      "plan.json": "938fcf75eb3011760cd4099d84516f22303bcca420e681ec6475f40f54e3ff5d",
+      "snare.wav": "0139d44af4b5e878712103a214aae7f1a0a59f254d787b80f7529351fab9d5b7",
+      "keys.wav": "d78322f49c45bf52dcba3f99de1b8b37f1281239e4a2a1bc006d05100d26698d",
+      "pluck.wav": "6aa1d23a5109f32845292c9c73bbccbd97929084c0fa553a9fd6948223abd934",
+      "session.json": "09eb53cc4511de3e09b64add5aa64e2ffcb213d1013e6425823136b355db4ead",
+      "mix.wav": "c058f72c74935ea0db9c50c8924112d9743fee61703e69e89567fd6f73ddaf10",
+      "bass.wav": "b083f8f4a64d4d2890f42b366aa282f08bdb4672c37456f051fcbbc6968b626b",
+      "hat.wav": "83be10d56171e3cd162b0d12cf0e60afebb0b881178ca8df4c253017fec6812e",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "2d6cfb268cf43d5427d689b11f4f9b7bf9b3518f34cbed71e6989b5533f78e6c"
+    },
+    "notes": 320,
+    "samples": 1881601,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  },
+  "straight-120-16": {
+    "sha256": {
+      "kick.wav": "71c3b33f3b82e7b21fb75d02ec0b82ada95850b8bc1b1a54915c34a233dda18b",
+      "plan.json": "ec28d3d67f36a828041aa46f3d91694155d45cbe35deaa8aef8198179bfdfc34",
+      "snare.wav": "3f5666b13e7b7448ded0d0af5f0de5c1c8b74dfa81f0a29c6819661c535a9448",
+      "keys.wav": "36110c918c5734f4be2b1ae41f6f3248400cb0005d2946ebde22734f06b44313",
+      "pluck.wav": "9346ecb88ec6a11a0bbb5b370a97189ac7d4fd202dc609044d72d8f9793a2e12",
+      "session.json": "dd07d0581264bd28aed0182de785e304402ad181bbe629d8363ee663a90abc7b",
+      "mix.wav": "a6ae7ad46563588e10ad495b8b5ffa1d7fd5515e138da09419cf61ec655f5302",
+      "bass.wav": "55279c8d092315901489efcdc2b6c424b4ed8e80e482d8acd59584c010d7aee7",
+      "hat.wav": "6ad9b89234835829a65ced025a6aa637c6ab4cfa2ba7fc9a76ffd89792b01315",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "0083dc654bff1667de5c0b1e0c5f3229b8994dc2fd2bdb4ff519c2f9da2ef656"
+    },
+    "notes": 320,
+    "samples": 1411200,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  },
+  "straight-150-16": {
+    "sha256": {
+      "kick.wav": "75692c73b07816f46fb36d6750658e44f549723f0efd6d34324e2a2aca43a0e4",
+      "plan.json": "1218878c5ce5a64896105aa38df12b96d80221d504b5ab9a88cc3a041303b590",
+      "snare.wav": "74d3cea307cf36231f561005db50017c4e3ea5bfcaef7c75407f0c1ef8bb707f",
+      "keys.wav": "a0c236f397325fbd757a1217ae4b532eba334b9a5b24ab2facab7aae3819f970",
+      "pluck.wav": "78242e490bce4ecf6a65b784c6d0827400650f102b73d5732c7d3b3c5ea98a81",
+      "session.json": "83896df9077720b41d47463a08e67e4b58e9b4791c16e68af5e77896420d54eb",
+      "mix.wav": "5f179c5a72d4228bee92ce38e2da8200a23768db9d750c8ef3bd15ebca6b5ce8",
+      "bass.wav": "70ac15ea65461884238e392f530c397c923d80a332b25a668a80bfd2d15f607a",
+      "hat.wav": "8e96fd78db1dfc04955923b8613061bf1fc3f22887f00dcf988dda980d05906c",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "df9dc4f8aa663a1332ba2a38ca5bda787a94ff7ae8dfbeb741ba9420cd8e05c6"
+    },
+    "notes": 320,
+    "samples": 1128960,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  },
+  "static-90-16": {
+    "sha256": {
+      "kick.wav": "faf9627c0163d22bb22b7b8fd690c3d235b06946c88f70906e2fc23977403c97",
+      "plan.json": "b96428b60c4f3dea3813c07d6a238f5c4eab703185e3813974d5c2d2727ce55a",
+      "snare.wav": "0139d44af4b5e878712103a214aae7f1a0a59f254d787b80f7529351fab9d5b7",
+      "keys.wav": "9d8c4565bd7e7da4a7d1cd4928c6ced4f45c5cb8921268be6f75d6d7db1732be",
+      "pluck.wav": "d2e534c477dba25eb8ab01bb9b3c2c4753d828588fcfac2253ce523540ac0f20",
+      "session.json": "17908062c0c7a63cb8b74ee7396c3ca7c204288db7fdfa68f3b81136aa0213fb",
+      "mix.wav": "57c2709b857a19ddd0d899ccbf0a6227c1a531d664dd93ea29343a60e4bcb568",
+      "bass.wav": "4c910c560573b1942ef77ac4903ecde604bb01e44e05c94004ffa7d8bd04b8b1",
+      "hat.wav": "83be10d56171e3cd162b0d12cf0e60afebb0b881178ca8df4c253017fec6812e",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "3fa54faf10be835515cb112731f0933ae5f8486ad48460f63489fea543b17990"
+    },
+    "notes": 320,
+    "samples": 1881601,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  },
+  "static-120-16": {
+    "sha256": {
+      "kick.wav": "71c3b33f3b82e7b21fb75d02ec0b82ada95850b8bc1b1a54915c34a233dda18b",
+      "plan.json": "1da585f992466aa0be9a446f9bf23ce9d006bae45f36d6001e6431bbfdd987ef",
+      "snare.wav": "3f5666b13e7b7448ded0d0af5f0de5c1c8b74dfa81f0a29c6819661c535a9448",
+      "keys.wav": "5a870e26ae3f02f577f485fde44e4ba78afefe2a60e5ee229915957db08b6c2f",
+      "pluck.wav": "d9166315dd5be69aec0e343ec6b7ec1d415e7e369ed797d782f4f13e5d2974ed",
+      "session.json": "a501eb60cce4c4b17d4ec1ba35719d315ecf6659ce284af4d1bca68036e84af5",
+      "mix.wav": "b0e079566ca1c6d6324003615bda90a914c5c8f8e5e04355846ca0a956584a73",
+      "bass.wav": "7bbcb6bdd3400d467af3e160472789368818c675948554942fffba598ced9ecd",
+      "hat.wav": "6ad9b89234835829a65ced025a6aa637c6ab4cfa2ba7fc9a76ffd89792b01315",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "6197c2f530a8b018dfa0119148dcd29578dfcf942a4ec4b2f50eb2c338a8af03"
+    },
+    "notes": 320,
+    "samples": 1411200,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  },
+  "static-150-16": {
+    "sha256": {
+      "kick.wav": "75692c73b07816f46fb36d6750658e44f549723f0efd6d34324e2a2aca43a0e4",
+      "plan.json": "d035f9a19a8f696135839ad59dd47f002cd7956d34a63f7b819d4793d3a04608",
+      "snare.wav": "74d3cea307cf36231f561005db50017c4e3ea5bfcaef7c75407f0c1ef8bb707f",
+      "keys.wav": "59ff9a84189df7bf79dd416af64e926c315c6a44ba3ebf3f7cbf18123057d0cc",
+      "pluck.wav": "74d41e466b2239021b0407fb5ab5eb242415727d460b6a3fab7850a4a5a2c904",
+      "session.json": "7c21208a064d07e62e4fcae386cfe89c5cd0240fdd7ad330b05d7f83dbc5e19b",
+      "mix.wav": "9387fa2d144b1c2c2569c4e30aa8e639abaf78cb7f75b652fbad23e2d527fe69",
+      "bass.wav": "1857eea21a9a3f324ab69243d18a619ab006606f512722b447322cf477ae51f8",
+      "hat.wav": "8e96fd78db1dfc04955923b8613061bf1fc3f22887f00dcf988dda980d05906c",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "3a3fb3d9c1310abc41237816bffd24d98b59411c0147ce608b4aa453da2f3582"
+    },
+    "notes": 320,
+    "samples": 1128960,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  },
+  "swing-90-16": {
+    "sha256": {
+      "kick.wav": "faf9627c0163d22bb22b7b8fd690c3d235b06946c88f70906e2fc23977403c97",
+      "plan.json": "0b245e943ec5dd6c846084c92cf364c0f578083a6f5e48be401b24c836b03291",
+      "snare.wav": "0139d44af4b5e878712103a214aae7f1a0a59f254d787b80f7529351fab9d5b7",
+      "keys.wav": "d78322f49c45bf52dcba3f99de1b8b37f1281239e4a2a1bc006d05100d26698d",
+      "pluck.wav": "6aa1d23a5109f32845292c9c73bbccbd97929084c0fa553a9fd6948223abd934",
+      "session.json": "9a6a35a667a915235bc548882540405ed5def7348960215b28411237057061dc",
+      "mix.wav": "99329bb758a5bf4b078eb15c153a4ce254c2b2de9e9ce99b169916cb8eb20c6c",
+      "bass.wav": "83c3ffe3062d912c6b5435b4b8161878c6b0894e9c6c5a0f0170b973437bfe32",
+      "hat.wav": "c18754674d01c6bfd974467dd573169c842eae399e98c264eec9be195daf58e4",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "2d84a49a2273a2863d8f470d849b81d10ed9e5e0f1f55ef52e3a93367fbd3108"
+    },
+    "notes": 320,
+    "samples": 1881601,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  },
+  "swing-120-16": {
+    "sha256": {
+      "kick.wav": "71c3b33f3b82e7b21fb75d02ec0b82ada95850b8bc1b1a54915c34a233dda18b",
+      "plan.json": "965c00a10307a70c866bee78c34d6fcfe4d74dbe5ce6ecadf988e1017a6b090f",
+      "snare.wav": "3f5666b13e7b7448ded0d0af5f0de5c1c8b74dfa81f0a29c6819661c535a9448",
+      "keys.wav": "36110c918c5734f4be2b1ae41f6f3248400cb0005d2946ebde22734f06b44313",
+      "pluck.wav": "9346ecb88ec6a11a0bbb5b370a97189ac7d4fd202dc609044d72d8f9793a2e12",
+      "session.json": "5def0f8a69c7ef2cc8f9fcb24477aadd1e113ce9c0b235f5fa6339ba81c675bc",
+      "mix.wav": "f64aec5b84fbe8943ef33c7e7740cc154515db2317fa0db4dff414d6302e4aba",
+      "bass.wav": "3944c049951115e18fdcc989b7133b61a40cc8bf73e15878f0253c005e771002",
+      "hat.wav": "bcfd86c68ad1d93121c9ee3b4b575df53b843599dfbd368959a839ff91af485a",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "543e5f9d958b7f20aeb9366f124fdbd41705ff33e78190564604feb513ebd492"
+    },
+    "notes": 320,
+    "samples": 1411200,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  },
+  "swing-150-16": {
+    "sha256": {
+      "kick.wav": "75692c73b07816f46fb36d6750658e44f549723f0efd6d34324e2a2aca43a0e4",
+      "plan.json": "d16e23bda03fa67606c2190b05b307ceb0cc2b8a8a21047ba8a2110bb5147ce5",
+      "snare.wav": "74d3cea307cf36231f561005db50017c4e3ea5bfcaef7c75407f0c1ef8bb707f",
+      "keys.wav": "a0c236f397325fbd757a1217ae4b532eba334b9a5b24ab2facab7aae3819f970",
+      "pluck.wav": "78242e490bce4ecf6a65b784c6d0827400650f102b73d5732c7d3b3c5ea98a81",
+      "session.json": "9543e66ac97885c838bbafd5e849ace9031d1ca77a0e2ff34f1fff2148a0bef2",
+      "mix.wav": "d5b763322013719217bbc6edca58204eaaab0ac704520613edc1bb1a0d654cbf",
+      "bass.wav": "18454d4f907810a2cb2ef2b964e338c9130460e5bfa4cb944515e4b2cb049227",
+      "hat.wav": "3258c98b1e251d4be8ec22beb8daa8465425a51bdd42b545aabdff80df3c209f",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "2cc6bab3a01655818b5f4ac1901d2c2164f3086e5dafaaa70eaf8747c148dd81"
+    },
+    "notes": 320,
+    "samples": 1128960,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  },
+  "broken-90-16": {
+    "sha256": {
+      "kick.wav": "d40504bac060f287eab64442c4395c117b7eb740b9ba9bbb164647db496885c8",
+      "plan.json": "af5ecb204d852eb877a5f4ed966da49ad4cfe23b72c81b0b4b73431a5f30b188",
+      "snare.wav": "0139d44af4b5e878712103a214aae7f1a0a59f254d787b80f7529351fab9d5b7",
+      "keys.wav": "d78322f49c45bf52dcba3f99de1b8b37f1281239e4a2a1bc006d05100d26698d",
+      "pluck.wav": "6aa1d23a5109f32845292c9c73bbccbd97929084c0fa553a9fd6948223abd934",
+      "session.json": "592104bc4f5d23d13de33d4860cd15d1bc8284cc62d76ce5193e8ae20411f160",
+      "mix.wav": "76bebfd18dfa338980206614b027d0a239dacd88c9dfc64909d0b8cb530cb83e",
+      "bass.wav": "b083f8f4a64d4d2890f42b366aa282f08bdb4672c37456f051fcbbc6968b626b",
+      "hat.wav": "83be10d56171e3cd162b0d12cf0e60afebb0b881178ca8df4c253017fec6812e",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "f37c0ee4b985f0196876468dc977e367eb8dbcb2f04ad0646c81d95bc74e20b9"
+    },
+    "notes": 304,
+    "samples": 1881601,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  },
+  "broken-120-16": {
+    "sha256": {
+      "kick.wav": "7ba32343b173ddf390edf38ee55456b5a5137be6c76f2fcdfede669aeb9b8c82",
+      "plan.json": "49299e2b8e4ad89d8f13d04c77fefeacc535ba29c4ff6590d2806f605b2fd0ea",
+      "snare.wav": "3f5666b13e7b7448ded0d0af5f0de5c1c8b74dfa81f0a29c6819661c535a9448",
+      "keys.wav": "36110c918c5734f4be2b1ae41f6f3248400cb0005d2946ebde22734f06b44313",
+      "pluck.wav": "9346ecb88ec6a11a0bbb5b370a97189ac7d4fd202dc609044d72d8f9793a2e12",
+      "session.json": "8f5428abcc7b4ece87fdc877b6faa5d693b3df902c8476355fd6388b9471594b",
+      "mix.wav": "18708e8f0ef9f09779db34ebcb6ea3a1ecb2e9cef08ba216845895d7549e5e83",
+      "bass.wav": "55279c8d092315901489efcdc2b6c424b4ed8e80e482d8acd59584c010d7aee7",
+      "hat.wav": "6ad9b89234835829a65ced025a6aa637c6ab4cfa2ba7fc9a76ffd89792b01315",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "c5a7df30640cc8f5d506cec74efb0928fde3e53ec842485a602eb6fe51b6c4de"
+    },
+    "notes": 304,
+    "samples": 1411200,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  },
+  "broken-150-16": {
+    "sha256": {
+      "kick.wav": "eabfc94bdfc2d15ed965f0d7b1cd18905d891734c49218fee2be3e1e10f20a0b",
+      "plan.json": "0a99e7fdba9d76ced495974228e4f622050d0862e4ab64d2c029545c05819aab",
+      "snare.wav": "74d3cea307cf36231f561005db50017c4e3ea5bfcaef7c75407f0c1ef8bb707f",
+      "keys.wav": "a0c236f397325fbd757a1217ae4b532eba334b9a5b24ab2facab7aae3819f970",
+      "pluck.wav": "78242e490bce4ecf6a65b784c6d0827400650f102b73d5732c7d3b3c5ea98a81",
+      "session.json": "872efe4e11c2106b02c4c2fde8ee65b9c0d327b1f4045f560f0fdd83abac552b",
+      "mix.wav": "a086df2c777b5086c4e4a6795ceb99354a7e00c726e2303da6762cf1505159dc",
+      "bass.wav": "70ac15ea65461884238e392f530c397c923d80a332b25a668a80bfd2d15f607a",
+      "hat.wav": "8e96fd78db1dfc04955923b8613061bf1fc3f22887f00dcf988dda980d05906c",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "999642ae99450a38dcd8c89955fd8b7bf2ddde9618bb0c366339e139dfd16448"
+    },
+    "notes": 304,
+    "samples": 1128960,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  },
+  "straight-120-80": {
+    "sha256": {
+      "kick.wav": "864e71f2c6ff06a5248339003d6e8c16ed8cf2ebf991ba82578b551c1ca30938",
+      "plan.json": "53e0513ca17386c2e77cbf011856889137daf543b3c6109085fc01215ff25780",
+      "snare.wav": "6a0305ec215bb3d811e37940731bcb93b6af9be280c86eaa9bfa2218439d0d4e",
+      "keys.wav": "27b7b45133885434ee5715866354cacfb655200b0693f2124800924f9dde17c1",
+      "pluck.wav": "9085106c660647ba93e5c9d76fd8c5f3c136421fedcb6a7a6e877967d0ca247e",
+      "session.json": "1a57125af3087525f8d26b2abfb1b84fa3a33cfe2bf7d45d9771c5ad57a530eb",
+      "mix.wav": "e51cf2561b54abec03dd5a7224fd5c7941a51ba8832cdb9418f224aed90e1986",
+      "bass.wav": "eb72ca74baf93dafd88d47d607d413079cc7aa9622b7b93187d7e3f38a99cb7d",
+      "hat.wav": "e1e1ea71ce50a8d3c3e135f7d6157abb2bde163831840c9b83fdbbdd15f59cea",
+      "unchanged.json": "10a8a6ded6eda45cb5c4aff1b751d45d6836f35f6a3c539da48763abafe348b4",
+      "notes.mid": "1ef9c16f061db12a50e97b09cebd93c93aa9fe32118b21905c75ded5225b029a"
+    },
+    "notes": 1600,
+    "samples": 7056000,
+    "midi_unchanged": {
+      "mute": true,
+      "solo": true,
+      "reverse": true,
+      "gain": true,
+      "volume": true,
+      "clips": true,
+      "rate": false
+    }
+  }
+}
