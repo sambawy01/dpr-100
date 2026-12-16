@@ -5,7 +5,8 @@ root=Path(__file__).parent
 def key(x):
     return hashlib.sha256(json.dumps(x,sort_keys=True).encode()).hexdigest()
 def create():
-    old=list(csv.DictReader(open('beta4/results/tracks.csv')))
+    with open('beta4/results/tracks.csv') as f:
+        old=list(csv.DictReader(f))
     models=sorted({r['model'] for r in old})
     counts={x['id']:1 for x in GENRE_SUITE}
     briefs=[]
