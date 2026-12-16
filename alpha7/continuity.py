@@ -85,19 +85,48 @@ def candidates(a):
     return sorted(unique)
 
 
+def smooth_cycles(a,events,train):
+    """Identify sustained, evenly cycling fades on both sides of the valleys."""
+    if len(train)<8:
+        return set()
+    fades=set()
+    for i in train:
+        t,w,_,_,digital_cut=events[i]
+        l,r=t*MS,(t+w)*MS
+        if digital_cut or l<24*MS or r+24*MS>len(a):
+            continue
+        def energy(x):
+            return np.mean(x*x)
+        # Outside the valley itself. A hard splice usually has an active lip.
+        if (energy(a[l-4*MS:l]) < .2*energy(a[l-24*MS:l-12*MS]) and
+            energy(a[r:r+4*MS]) < .2*energy(a[r+12*MS:r+24*MS])):
+            fades.add(i)
+    times=np.array([e[0] for e in events])
+    protected=set(fades)
+    # Bridge occasional transients within a run of repeated envelope minima.
+    for i in range(len(events)-7):
+        group=range(i,i+8)
+        steps=np.diff(times[i:i+8])
+        if (np.ptp(steps)<=max(12,.05*np.median(steps))
+                and sum(j in fades for j in group)>=6):
+            protected.update(j for j in group if j in train and not events[j][4])
+    return protected
+
+
 def continuity(a,narrow):
     events=candidates(a)
     train=repeated([e[0] for e in events])
     echoes=same_phrase(a,events,train)
+    smooth=smooth_cycles(a,events,train)
     records=[]
     for i,(t,w,d,ch,exact) in enumerate(events):
         # Linear depth above the floor. Repeated low-contrast valleys remain
         # ambiguous. Deep dropouts over a changing bed retain their cost.
         raw=min(1,(d-8)/24)*min(1,(w/10)**.5)*(.5 if ch!='both' else 1.)
-        ambiguous=i in train and (d<16 or i in echoes)
+        ambiguous=i in train and (d<16 or i in echoes or i in smooth)
         units=0. if ambiguous else raw
         records.append(dict(ms=t,width=w,depth=d,channel=ch,digital=exact,
-                            train=i in train,echo=i in echoes,raw=raw,units=units))
+                            train=i in train,echo=i in echoes,fade=i in smooth,raw=raw,units=units))
     isolated=[int(t) for t in narrow if all(abs(t-e[0])>90 for e in events)]
     def score(policy):
         rate=(sum(policy(r) for r in records)+.5*len(isolated))*60*SR/len(a)
