@@ -9,6 +9,7 @@ from alpha6.core import core
 from beta1.report import bootstrap,compare
 from beta2.replay import verify
 from .ensemble import fuse
+from .phase import phase
 
 
 def reconcile(folder,out):
@@ -27,7 +28,9 @@ def reconcile(folder,out):
         if sha!=d['sha'] or abs(b['seconds']-d['seconds'])>.01 or sha in evidence:
             raise ValueError('mismatched recording')
         s=fuse(b['times'],d)
+        check,alt=phase(s['events'],np.load(folder/(sha+'.npy')))
         evidence[sha]=dict(consensus=s.pop('events'),multi=d['multi'],dp=d['dp'],
+                           alternative=alt if check['flag']=='competing' else [],
                            strength=d['multi_strength'])
         if 'track' in r:
             initial=tracks[r['track']]
@@ -44,7 +47,7 @@ def reconcile(folder,out):
         value=core(dict(parts,timing=s['timing'])) if accepted else None
         return dict(**info,sha=sha,core2=y,core3_observed=value,provisional=value if accepted else y,
             lower=value if accepted else 0.,upper=value if accepted else core(dict(parts,timing=20.)),
-            beta2_timing=old,**s)
+            beta2_timing=old,**s,phase=check['flag'],on=check['on'],between=check['between'])
     rows=[one(r) for r in read(Path('beta2/results/tracks.csv'))]
     titles=[one(r) for r in read(Path('beta2/results/references.csv'))]
     if len(evidence)!=201:
