@@ -49,7 +49,8 @@ def audio(job):
     path=cache/f'{case}-{hz}.wav'
     wavfile.write(path,SR,x)
     sha=hashlib.sha256(path.read_bytes()).hexdigest()
-    process((path,sha,None,root/'models',cache))
+    if not (cache/(sha+'.npz')).exists():
+        process((path,sha,None,root/'models',cache))
     with np.load(cache/(sha+'.npz')) as z:
         r=timing(z['logits'],z['mel'].astype('f'))
     c=analyze(r['beat_times'],r['downbeat_times'],pulse(spectrum(x)),len(x)/SR)
@@ -59,7 +60,7 @@ def audio(job):
 if __name__=='__main__':
     root,out=map(Path,sys.argv[1:])
     (root/'b2lab').mkdir(exist_ok=True)
-    jobs=[(root,name,t,hz) for hz in (352,440) for name,t in cases(96,120,7)
+    jobs=[(root,name,t,hz) for hz in (352,440,389,487) for name,t in cases(96,120,7)
           if name in ('fixed','groove','ramp','rubato','step','ramp_step','jitter55')]
     with ProcessPoolExecutor(2) as pool:
         write_csv(out/'audio.csv',list(pool.map(audio,jobs)))

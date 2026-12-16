@@ -34,9 +34,21 @@ def score(times,c):
     jump=(abs(d[:,8]-typical)>.0800001)&(np.ptp(peers,axis=1)<.055)
     # Missing beats are ambiguous. Test the phase of their return separately.
     gap=dt>1.4*period
-    gap_shift=gap & (abs(dt-np.rint(dt/period)*period)>.08)
+    gap_shift=np.zeros(len(dt),dtype=bool)
+    for i in np.flatnonzero(gap):
+        # Estimate expected elapsed time from adjacent single intervals.
+        near=dt[max(0,i-8):i+9]
+        neighbors=near[(near>.6*period)&(near<1.4*period)]
+        if len(neighbors)<6:
+            continue  # Already excluded from the supported windows.
+        nearby=np.median(neighbors)
+        count=round(dt[i]/nearby)
+        if count>4:
+            nearby=period  # Avoid compounding local quantization over long gaps.
+            count=round(dt[i]/period)
+        gap_shift[i]=abs(dt[i]-count*nearby)>.08+1e-8
     abrupt=int(np.sum(jump & ~gap[8:-8])+gap_shift.sum())
-    if spread is None or support<.65 or c['coverage']<.75:
+    if spread is None or usable.mean()<.65 or c['coverage']<.75:
         reason='insufficient_support'
     elif spread<.015:
         reason='steady'
