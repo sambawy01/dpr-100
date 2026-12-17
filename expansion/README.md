@@ -11,3 +11,23 @@ For the seven other model labels, collect the same briefs in queue order from th
 ## Analysis
 
 Before pooling, verify SHA-256 hashes, inspect near-duplicates, decode each file, and review duration and sample format. Report coverage by system and distinguish generation failures from tracker abstentions. Analyze matched briefs for the same model versions first, with separate legacy and prospective estimates. Weight genres equally and briefs equally within genre, average over takes within a brief. For uncertainty resample paired genres and then paired briefs within genre, with separate take draws per system. Report all planned pairwise contrasts and uncertainty. Two briefs per genre remain sparse. If versions change, collect bridge runs on the original prompts or show separate cohorts. Do not rank a partially collected model against the legacy panel. Blinded repair time and aesthetic neutrality remain separate validation tasks.
+
+## Suno via Forge
+
+Run `python -m expansion.suno > /private/suno-plan.json` from the project root.
+Keep the LF bytes unchanged. This creates a plan for the Forge research account,
+with no network access or generation. Set SUNO_PLAN on the Forge server to that
+file. See SUNO.md on the matching Voxa branch.
+
+Use Generate pair in queue order. The provider returns two songs. The second pair
+supplies take three and an excluded fourth ID. Preserve each scored WAV and JSON
+using the suggested names in a new private directory. Retain the job ledger for
+refusals and failed slots. Do not substitute another clip, including the fourth.
+Run `python -m expansion.suno /private/collection` with NumPy and SoundFile.
+Missing files and review flags produce exit 1. Invalid identity, order and hash
+mismatches raise an error. A missing or different reported model needs review.
+A checksum proves file consistency only. The ledger and audio still need an
+independent provenance and near-duplicate check before any benchmark release.
+
+The bridge does not change frozen results, measure repair time or award native
+stems. A target tempo in a project is a transport setting, not a beat estimate.
