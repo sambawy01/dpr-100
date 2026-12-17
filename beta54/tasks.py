@@ -131,5 +131,3 @@ def run(job):
     require(len(rows) == len({r["test"] for r in rows}) == 29, "tasks")
     (out / (key + ".json")).write_text(json.dumps(data, allow_nan=False))
     return key
-
-

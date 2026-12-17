@@ -34,6 +34,7 @@ def fix(test, x, metric, limit, action, change):
 
 from .boundary import seam
 
+
 def job(args):
     path, key, d, out = args
     verify(path, key)
@@ -149,5 +150,3 @@ def job(args):
         json.dumps(dict(rows=rows, starts=starts), allow_nan=False)
     )
     return key
-
-
